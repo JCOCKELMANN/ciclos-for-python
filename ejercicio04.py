@@ -1,4 +1,7 @@
 """
+Nombre: Julio César García Ockelmann
+Fecha: 28/02/2026
+
 Pseudocódigo:
 1. Iniciar un ciclo que se repita mientras el usuario quiera continuar
 2. Pedir un número al usuario

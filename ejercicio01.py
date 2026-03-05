@@ -1,5 +1,5 @@
 """
-Nombre: Tu nombre
+Nombre: Julio César García Ockelmann
 Fecha: 28/02/2026
 
 Pseudocódigo:

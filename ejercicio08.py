@@ -1,4 +1,7 @@
 """
+Nombre: Julio César García Ockelmann
+Fecha: 28/02/2026
+
 Pseudocódigo:
 1. Repetir mientras el usuario quiera
 2. Pedir N
